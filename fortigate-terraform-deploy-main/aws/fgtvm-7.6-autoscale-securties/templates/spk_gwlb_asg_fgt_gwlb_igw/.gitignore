@@ -1,0 +1,6 @@
+# FortiGate BYOL licenses and Terraform local state: never commit
+license/
+.terraform/
+*.tfstate
+*.tfstate.*
+terraform.tfvars
